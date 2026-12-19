@@ -1,3 +1,9 @@
+> **No longer maintained.** BlueRival no longer works on this project. It stays here for reference: it gets no fixes, no security updates and no new releases. BlueRival's maintained open-source projects are at https://bluerival.com/oss.
+>
+> The npm package `npme-auth-stash` is deprecated.
+>
+> This repository is BlueRival's fork of [vkurkine/npme-auth-stash](https://github.com/vkurkine/npme-auth-stash). Look there for the project itself.
+
 # npme-auth-stash
 
 
@@ -147,4 +153,3 @@ See [USAGE](./USAGE.md) documentation for how to use with the `npm` tool.
 # Troubleshooting
 
 Adjust log level in the configuration file as needed and check the log file for details when problems occur. **npm** client does not report errors very well and also the base **npmE** loses interesting error messages so often the module's log file is the only place where to see what really is going wrong.
-
